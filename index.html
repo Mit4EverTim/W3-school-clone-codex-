@@ -1,0 +1,102 @@
+<html>
+<head>
+  <title>CodeX — Learn to Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">C</span> CodeX</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle sidebar">☰</button>
+    <nav class="top-links">
+      <a href="#" data-course="scratch">Scratch</a>
+      <a href="#" data-course="html">HTML</a>
+      <a href="#" data-course="css">CSS</a>
+      <a href="#" data-course="javascript">JavaScript</a>
+    </nav>
+    <div class="top-actions">
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">◐</button>
+      <a class="login-link" href="#courses">Explore courses</a>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="side-heading">LEARNING PATHS</div>
+    <a class="side-link active" href="#" data-page="home"> <span>Home</span></a>
+    <div class="side-heading">COURSES</div>
+    <button class="course-heading" data-course="scratch"><span>🧩</span> Scratch <span class="chevron">›</span></button>
+    <div class="lesson-list" data-list="scratch">
+      <a href="#" data-lesson="scratch-intro">Introduction</a>
+      <a href="#" data-lesson="scratch-motion">Motion blocks</a>
+      <a href="#" data-lesson="scratch-events">Events</a>
+      <a href="#" data-lesson="scratch-project">First project</a>
+    </div>
+    <button class="course-heading" data-course="html"><span>🌐</span> HTML <span class="chevron">›</span></button>
+    <div class="lesson-list" data-list="html">
+      <a href="#" data-lesson="html-intro">HTML Introduction</a>
+      <a href="#" data-lesson="html-elements">HTML Elements</a>
+      <a href="#" data-lesson="html-headings">HTML Headings</a>
+      <a href="#" data-lesson="html-paragraphs">HTML Paragraphs</a>
+      <a href="#" data-lesson="html-links">HTML Links</a>
+    </div>
+    <button class="course-heading" data-course="css"><span>🎨</span> CSS <span class="chevron">›</span></button>
+    <div class="lesson-list" data-list="css">
+      <a href="#" data-lesson="css-intro">CSS Introduction</a>
+      <a href="#" data-lesson="css-syntax">CSS Syntax</a>
+      <a href="#" data-lesson="css-selectors">CSS Selectors</a>
+      <a href="#" data-lesson="css-colors">CSS Colors</a>
+      <a href="#" data-lesson="css-box">CSS Box Model</a>
+    </div>
+    <button class="course-heading" data-course="javascript"><span>⚡</span> JavaScript <span class="chevron">›</span></button>
+    <div class="lesson-list" data-list="javascript">
+      <a href="#" data-lesson="javascript-intro">JS Introduction</a>
+      <a href="#" data-lesson="javascript-variables">Variables</a>
+      <a href="#" data-lesson="javascript-functions">Functions</a>
+      <a href="#" data-lesson="javascript-events">Events</a>
+      <a href="#" data-lesson="javascript-dom">DOM</a>
+    </div>
+    <div class="sidebar-footer">Learn something new every day ✨</div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="content-wrap" id="content">
+      <div class="eyebrow">WELCOME TO CODESCHOOL</div>
+      <h1>Learn to Code</h1>
+      <p class="lead">Build your skills with simple tutorials, clear examples, and hands-on practice.</p>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search a tutorial..." aria-label="Search tutorials">
+        <button id="searchBtn">Search</button>
+      </div>
+      <h2 id="courses">Choose a course</h2>
+      <div class="course-grid">
+        <article class="course-card scratch-card">
+          <div class="course-icon">🧩</div><h3>Scratch</h3>
+          <p>Learn programming with colorful blocks, animations, and games.</p>
+          <button data-course="scratch">Start learning →</button>
+        </article>
+        <article class="course-card html-card">
+          <div class="course-icon">&lt;/&gt;</div><h3>HTML</h3>
+          <p>Learn the structure and content of web pages.</p>
+          <button data-course="html">Start learning →</button>
+        </article>
+        <article class="course-card css-card">
+          <div class="course-icon">🎨</div><h3>CSS</h3>
+          <p>Style web pages with colors, layouts, and responsive design.</p>
+          <button data-course="css">Start learning →</button>
+        </article>
+        <article class="course-card js-card">
+          <div class="course-icon">JS</div><h3>JavaScript</h3>
+          <p>Make websites interactive with the language of the web.</p>
+          <button data-course="javascript">Start learning →</button>
+        </article>
+      </div>
+      <section class="learning-banner">
+        <div><span class="eyebrow">YOUR LEARNING JOURNEY</span><h2>Learn at your own pace</h2>
+        <p>Choose a topic from the sidebar and work through each lesson step by step.</p></div>
+        <div class="banner-symbol">&lt; / &gt;</div>
+      </section>
+      <footer>CodeSchool demo project · Inspired by common online tutorial layouts. Not affiliated with W3Schools.</footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
